@@ -5,6 +5,14 @@ def zbroji(a, b):
 def oduzmi(a, b):
     return a - b
 
+def pomnozi(a, b):
+    return a * b
+
+
+def podijeli(a, b):
+    if b == 0:
+        raise ValueError("Dijeljenje s nulom nije dopušteno")
+    return a / b
 
 def main():
     print("Kalkulator v1")
