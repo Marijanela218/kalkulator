@@ -15,7 +15,7 @@ def podijeli(a, b):
     return a / b
 
 def main():
-    print("Kalkulator v1")
+    print("Dobrodošli u kalkulator")
     a = float(input("Prvi broj: "))
     op = input("Operacija (+, -): ")
     b = float(input("Drugi broj: "))
