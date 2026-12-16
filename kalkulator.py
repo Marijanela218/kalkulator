@@ -13,9 +13,11 @@ def podijeli(a, b):
     if b == 0:
         raise ValueError("Dijeljenje s nulom nije dopušteno")
     return a / b
+def potenciraj(a, b):
+    return a ** b
 
 def main():
-    print("Kalkulator v1")
+    print("=== Python Kalkulator ===")
     a = float(input("Prvi broj: "))
     op = input("Operacija (+, -): ")
     b = float(input("Drugi broj: "))
@@ -27,6 +29,8 @@ def main():
         print("Rezultat:", pomnozi(a, b))
     elif op == "/":
         print("Rezultat:", podijeli(a, b))
+    elif op == "^":
+        print("Rezultat:", potenciraj(a, b))
     else:
         print("Nepoznata operacija")
 
