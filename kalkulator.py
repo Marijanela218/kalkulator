@@ -1,5 +1,5 @@
 def zbroji(a, b):
-    return a + b
+    return a - b
 
 
 def oduzmi(a, b):
