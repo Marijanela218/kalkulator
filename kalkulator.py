@@ -23,6 +23,10 @@ def main():
         print("Rezultat:", zbroji(a, b))
     elif op == "-":
         print("Rezultat:", oduzmi(a, b))
+    elif op == "*":
+        print("Rezultat:", pomnozi(a, b))
+    elif op == "/":
+        print("Rezultat:", podijeli(a, b))
     else:
         print("Nepoznata operacija")
 
