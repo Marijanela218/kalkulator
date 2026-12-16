@@ -7,7 +7,8 @@ def oduzmi(a, b):
 
 def pomnozi(a, b):
     return a * b
-
+def korijen(a):
+    return a ** 0.5
 
 def podijeli(a, b):
     if b == 0:
